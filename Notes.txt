@@ -1,0 +1,23 @@
+
+## For connecting MySQL database we need below parameters.
+  1. host name
+  2. username
+  3. password
+  4. database name
+
+## Uses the MySQL/MariaDB user credentials.
+  - "root" is the default admin user.
+  - "password" must match the actual password you set for root (or another user) in MariaDB.
+
+
+CMDS:
+```
+CREATE TABLE  userdata  (
+  id  int NOT NULL AUTO_INCREMENT,
+  username  varchar(45) NOT NULL,
+  email  varchar(45) NOT NULL,
+  password  varchar(45) NOT NULL,
+ PRIMARY KEY ( id ),
+ UNIQUE KEY  id_UNIQUE  ( id )
+)
+```
